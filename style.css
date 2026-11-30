@@ -458,6 +458,24 @@
       box-shadow: 0 5px 15px rgba(139,92,246,0.4);
     }
 
+    .project-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 0.75rem;
+      color: #c4b5fd;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .project-link:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
 .capture-image-viewport {
   scrollbar-width: thin;
   scrollbar-color: #64748b rgba(255, 255, 255, 0.08);
